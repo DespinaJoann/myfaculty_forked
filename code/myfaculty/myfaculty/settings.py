@@ -91,12 +91,12 @@ INSTALLED_APPS = [
     'export',
     'hrms',
 
-    # Why those apps' patterns are not configured here ?
-    # mailer ?
+    # Why those apps' patterns where not configured here ?
+    'mailer',
     # scripts ?
     # celery ?
     # locale ?
-    # curricula ?
+    'curricula',
 ]
 
 REST_FRAMEWORK = {

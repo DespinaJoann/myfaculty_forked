@@ -58,6 +58,8 @@ def is_associate(user):
     s = Associate.objects.filter(user=user)
     return s.count() == 1
 
+def is_doctoral_student(user):
+    return False
 
 def is_secreteriat(user):
     scope = get_secreteriat_scope(user)

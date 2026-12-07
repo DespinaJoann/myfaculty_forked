@@ -5,14 +5,14 @@ The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.0/topics/http/urls/
 Examples:
 Function views
-    1. Add an import:  from my_app import views
-    2. Add a URL to urlpatterns:  path('', views.home, name='home')
+1. Add an import:  from my_app import views
+2. Add a URL to urlpatterns:  path('', views.home, name='home')
 Class-based views
-    1. Add an import:  from other_app.views import Home
-    2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
+1. Add an import:  from other_app.views import Home
+2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
 Including another URLconf
-    1. Import the include() function: from django.urls import include, path
-    2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
+1. Import the include() function: from django.urls import include, path
+2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
 from django.urls import path, include
@@ -26,9 +26,6 @@ from myprofile.legal import LegalPage
 urlpatterns = [
     path("i18n/", include("django.conf.urls.i18n")),
     path('media/<path:path>', media_download, name='media_download'),
-    # Deliberately outside i18n_patterns (unlike the old api/, which is
-    # locale-prefixed) - apiv2 is a REST API, not a locale-aware UI.
-    path('apiv2/', include('apiv2.urls')),
     # Public legal pages (also given to Google's OAuth consent screen)
     path('privacy/', LegalPage.as_view(template_name='legal/privacy.html'), name='privacy'),
     path('terms/', LegalPage.as_view(template_name='legal/terms.html'), name='terms'),
@@ -41,14 +38,13 @@ urlpatterns = [
 
 urlpatterns += i18n_patterns(
     path('admin/', admin.site.urls),
-    path("", include("myprofile.urls")),      
-    path('curricula/', include('curricula.urls')),  
-    path('phdstuds/', include('phdstuds.urls')),
-    path('hrms/',include('hrms.urls')),
-    path("accounts/", include("django.contrib.auth.urls")) ,
+    path("", include("myprofile.urls")),
+    path('curricula/', include('curricula.urls')),
+    path('hrms/', include('hrms.urls')),
+    path("accounts/", include("django.contrib.auth.urls")),
 )
 
 
-if settings.DEBUG: 
+if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL,
                           document_root=settings.MEDIA_ROOT)

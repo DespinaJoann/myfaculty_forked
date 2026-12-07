@@ -26,7 +26,9 @@ urlpatterns = [
     
     path('staffmember-autocomplete/', views.StaffMemberAutocomplete.as_view(), name='staffmember-autocomplete'),
     path('student-autocomplete/', views.StudentAutocomplete.as_view(), name='student-autocomplete'),    
-    path('phd-students-autocomplete/', views.SecScopedPhDStudentAutoComplete.as_view(), name='phd-student-autocomplete'),
+    
+    ## !! DEPRECATED !! ##
+    # path('phd-students-autocomplete/', views.SecScopedPhDStudentAutoComplete.as_view(), name='phd-student-autocomplete'),
     
     path('signup/<str:token>',views.signup,name='signup'),
     path('signupsuccess',views.signup_success,name='signup_success'),
