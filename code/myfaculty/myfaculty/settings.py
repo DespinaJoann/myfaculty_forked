@@ -60,7 +60,9 @@ INSTALLED_APPS = [
     'django_extensions',
     'dal',
     'dal_select2',
+
     'myprofile.apps.MyprofileConfig',
+    
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -72,28 +74,29 @@ INSTALLED_APPS = [
     'allauth.account',
     'allauth.socialaccount',
     'allauth.socialaccount.providers.google',
+    
+    # I want use bootstrap but i keep it for now
     'crispy_forms',
     'crispy_bootstrap5',
+    
     'rest_framework',
     'rest_framework.authtoken',
     'django_recaptcha',
+
     'django_celery_results',
+    
     'imagekit',
     'core',
     'scopes',
-    'api',
-    'apiv2',
-    'rfs',
-    'associates',
-    'curricula',
     'export',
-    'projects',
-    'leaves',
-    'timesheets',
-    'theses',
-    'phdapplications',
-    'phdstuds',
     'hrms',
+
+    # Why those apps' patterns are not configured here ?
+    # mailer ?
+    # scripts ?
+    # celery ?
+    # locale ?
+    # curricula ?
 ]
 
 REST_FRAMEWORK = {

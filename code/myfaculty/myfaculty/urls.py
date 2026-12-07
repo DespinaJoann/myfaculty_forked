@@ -41,17 +41,10 @@ urlpatterns = [
 
 urlpatterns += i18n_patterns(
     path('admin/', admin.site.urls),
-    path('api/', include('api.urls')),
-    path("", include("myprofile.urls")),  
-    path('associates/', include('associates.urls')),  
-    path('projects/', include('projects.urls')),
-    path('timesheets/', include('timesheets.urls')),  
-    path('theses/', include('theses.urls')),      
-    path('leaves/', include('leaves.urls')),
+    path("", include("myprofile.urls")),      
     path('curricula/', include('curricula.urls')),  
     path('phdstuds/', include('phdstuds.urls')),
     path('hrms/',include('hrms.urls')),
-    path('phdapplications/', include('phdapplications.urls')),  
     path("accounts/", include("django.contrib.auth.urls")) ,
 )
 
