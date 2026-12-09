@@ -14,6 +14,11 @@ from romanize import romanize
 from scopes.utils import get_secreteriat_scope
 from imagekit.models import ImageSpecField
 from imagekit.processors import ResizeToFill
+
+# NOTE: It uses the basic premade user from django authentication module.
+# LOGIN -> create_user_if_required: User is internal ? ( exist ? save : create ) : login_with_email( exists ? save : create);
+# HACK: -> COMPOSITION pattern: The design pattern used to define the User roles and their relationships; aka: awnsers to the question "What User?".
+
 User = get_user_model()
 # Create your models here.
 
@@ -50,6 +55,10 @@ class AdminDepartment(models.Model):
         return self.title + ' (' + self.short_code + ')'
 
 class PersonalInfo(ScopedModelDep):
+
+    # NOTE: (def) any User
+    # Here are defined all the attributes of any given person/User
+    # Reference: Composition pattern (role)
 
     GENDER_MALE = "M"
     GENDER_FEMALE = "F"
@@ -236,6 +245,9 @@ class StaffMember(PersonStrMixin, ScopedModelDep):
     The basic staff member class. Stores information related to faculty members
     """
     
+    # NOTE: (def) faculty members' generals;
+    # Reference: Composition pattern (role)
+
     user = models.ForeignKey(User, on_delete=models.SET_NULL, blank=True, null=True)    
     email = models.EmailField(null=True)    
     given_name = models.CharField(max_length=50)
@@ -538,7 +550,6 @@ class DoctorateApplicant(ScopedModelPrg):
     def __str__(self):
         return f"{self.user.username}"        
         
-
 
 
 
