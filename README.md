@@ -13,12 +13,15 @@ It is maintained strictly for exploring and understanding the codebase, examinin
 - `curricula`
 - `hrms`
 
-> **Disclaimer:**
-> `main` currently keeps only the stabilized base skeleton. I'm in the early days of building out the new module over on the **`dev` branch**. So, head over to dev to follow the progress :)
+---
 
 ## Notes
 
-## `research_calls` structure
+> ### **Disclaimer:**
+>
+> `main` currently keeps only the stabilized base skeleton. I'm in the early days of building out the new module over on the **`dev` branch**. So, head over to dev to follow the progress :)
+
+### `research_calls` structure
 
 A rough, hasty first sketch of the `research_calls` app structure, kept on the dev branch while I build and iterate on top of the project skeleton :P.
 
