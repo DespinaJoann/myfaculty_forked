@@ -15,16 +15,18 @@ It is maintained strictly for exploring and understanding the codebase, examinin
 
 ## Notes
 
+## `research_calls` structure
+
 ```zsh
 research_calls/
 ├── __init__.py
 ├── apps.py
 ├── models.py          # Basic models +  READ-ONLY & no-delete rules
 ├── permissions.py     # Role checks/ controle (Applicant, HR_Admin, Evaluator) & scopes
-├── admin.py           # Διαχείριση με σεβασμό στο no-delete
+├── admin.py           # Administrating with respect to the no-delete rule
 ├── services/          # Flow logic + external calls (e.g. projects, protocol ...)
 ├── forms.py
 ├── views.py
-└── templates/         # TODO: to be made ....
+└── templates/         # TODO: to be me made ....
     └── research_calls/
 ```
