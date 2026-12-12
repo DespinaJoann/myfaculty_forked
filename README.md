@@ -13,11 +13,10 @@ It is maintained strictly for exploring and understanding the codebase, examinin
 - `curricula`
 - `hrms`
 
-## Notes
+> **Disclaimer:**
+> `main` currently keeps only the stabilized base skeleton. I'm in the early days of building out the new module over on the **`dev` branch**. So, head over to dev to follow the progress :)
 
-> ## Disclaimer
->
-> Main currently keeps only the stabilized base skeleton. I'm in the early days of building out the new module over on the **`dev` branch**. So, head over to dev to follow the progress :)
+## Notes
 
 ## `research_calls` structure
 
