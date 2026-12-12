@@ -12,6 +12,8 @@ from django.shortcuts import get_object_or_404
 
 User = get_user_model()
 
+# NOTE: A really useful python module for checking  "whether someone has the access to  "
+# most important functions -> is_internal_user(), is_hr_user(), get_user_roles()
 
 def is_hr_user(user):
     return HrStaff.objects.filter(user=user).exists() or user.is_superuser
@@ -84,6 +86,8 @@ def is_student(user):
 
 
 def get_user_roles(user):
+    # Returns a list with all the roles that a user has (owns). 
+   
     roles = []
 
     if isinstance(user, str):

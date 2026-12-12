@@ -1,6 +1,9 @@
 from django.utils.translation import gettext_lazy as _
 from django.urls import reverse_lazy
 
+# NOTE: A dictionary where the key is the name of the role and the value is a list containing all the links they can access through their dashboard
+# HACK: It somehow creates sth like a unit-based responsible access system for the dashboard
+
 APPS = {
     'department_secretariat': [
         {

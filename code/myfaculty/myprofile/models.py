@@ -215,6 +215,9 @@ class AdminStaff(PersonStrMixin, ScopedModelDep):
     """
     The basic administrative staff member class. Stores information related to administrative staff members
     """
+
+    # NOTE: (def) administrative members' info/attributes;
+    # Reference: Composition pattern (role)
     
     user = models.ForeignKey(User, on_delete=models.SET_NULL, blank=True, null=True)        
     handled_by_hr = models.BooleanField(null=True, default=False)   # Set to True if it can be handled by the HR department
@@ -351,6 +354,10 @@ class EmployeeManager(models.Manager):
 
 
 class Employee(models.Model):
+
+    #  NOTE: (def) admin or faculty staff;
+    # Reference: Composition pattern (role)
+
     is_admin_staff = models.BooleanField(null=True)
     is_faculty_staff = models.BooleanField(null=True)
     faculty_staff = models.ForeignKey(StaffMember, null=True, blank=True, on_delete=models.SET_NULL)
@@ -407,6 +414,9 @@ class Employee(models.Model):
             return f'{self.admin_staff.personal_info.given_name} {self.admin_staff.personal_info.surname} ({self.admin_staff.personal_info.email})'
     
 class Associate(ScopedModelDep):
+
+    #  NOTE: (def) special user type: associates;
+    # Reference: Composition pattern (role)
 
     user = models.ForeignKey(User, on_delete=models.SET_NULL, blank=True, null=True)
     

@@ -97,6 +97,10 @@ INSTALLED_APPS = [
     # celery ?
     # locale ?
     'curricula',
+
+    # NOTE: My django app
+    "research_calls.apps.ResearchCallsConfig",
+
 ]
 
 REST_FRAMEWORK = {

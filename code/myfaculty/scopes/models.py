@@ -6,6 +6,7 @@ from django.core.exceptions import PermissionDenied
 User = get_user_model()
 # Create your models here.
 
+
 class HrStaff(models.Model):
     user = models.ForeignKey(User, null=True, blank=True, on_delete=models.CASCADE)
     institution = models.ForeignKey('curricula.Institution', blank=True, on_delete=models.DO_NOTHING)
