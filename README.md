@@ -21,8 +21,6 @@ Main currently keeps only the stabilized base skeleton. I'm in the early days of
 
 ## `research_calls` structure
 
-A rough, hasty first sketch of the research_calls app structure, kept on the dev branch while I build and iterate on top of the project skeleton :P.
-
 ```zsh
 research_calls/
 ├── __init__.py
