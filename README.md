@@ -15,13 +15,13 @@ It is maintained strictly for exploring and understanding the codebase, examinin
 
 ## Notes
 
-## Disclaimer
-
-Main currently keeps only the stabilized base skeleton. I'm in the early days of building out the new module over on the **`dev` branch**. So, head over to dev to follow the progress :)
+> ## Disclaimer
+>
+> Main currently keeps only the stabilized base skeleton. I'm in the early days of building out the new module over on the **`dev` branch**. So, head over to dev to follow the progress :)
 
 ## `research_calls` structure
 
-A rough, hasty first sketch of the research_calls app structure, kept on the dev branch while I build and iterate on top of the project skeleton :P.
+A rough, hasty first sketch of the `research_calls` app structure, kept on the dev branch while I build and iterate on top of the project skeleton :P.
 
 ```zsh
 research_calls/
